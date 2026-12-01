@@ -140,6 +140,8 @@
         .contact-details { display: grid; gap: 20px; }
         .contact-item { display: flex; align-items: flex-start; gap: 13px; }
         .contact-item > span { color: var(--primary); font-size: 1.2rem; width: 24px; }
+        .contact-brand-icon { display: grid; place-items: center; flex: 0 0 24px; }
+        .contact-brand-icon svg { display: block; width: 20px; height: 20px; fill: currentColor; }
         .contact-item b { display: block; font-size: .85rem; color: var(--muted); font-weight: 500; }
         .contact-item a { overflow-wrap: anywhere; }
         .contact-item a:hover { color: var(--primary); }
