@@ -10,6 +10,10 @@ A responsive personal portfolio built with HTML, CSS, and vanilla JavaScript. It
 - Scroll reveal effects, with reduced-motion support
 - Contact form powered by FormSubmit
 
+## Skills
+
+The portfolio highlights eight skills: HTML, CSS, JavaScript, Python, PHP, DBMS, MySQL, and data structures and algorithms (DSA).
+
 ## Featured projects
 
 - [To-Do List](https://github.com/TirthankarNarayanBasu/To-Do-List) — Add tasks and remove them when they’re done.
@@ -21,6 +25,11 @@ The portfolio also features a QR Code Generator and a Course Registration Form.
 ## View locally
 
 Open `index.html` in a browser. No build step or package installation is required.
+
+## Contact
+
+- [GitHub](https://github.com/TirthankarNarayanBasu)
+- [LinkedIn](https://www.linkedin.com/in/tirthankar-narayan-basu-808633323)
 
 ## Project files
 
