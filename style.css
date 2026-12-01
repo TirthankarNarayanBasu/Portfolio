@@ -109,8 +109,6 @@
         .profile-caption { display: flex; justify-content: space-between; gap: 15px; margin-top: 18px; }
         .profile-caption strong { font-family: "Space Grotesk", sans-serif; }
         .profile-caption small { color: var(--muted); display: block; margin-top: 3px; }
-        .profile-number { color: var(--primary); font-size: 1.4rem; font-weight: 700; }
-
         .about-grid, .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 64px; align-items: start; }
         .about-copy { color: var(--muted); font-size: 1.05rem; }
         .about-copy p + p { margin-top: 18px; }
