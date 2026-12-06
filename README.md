@@ -18,12 +18,9 @@ The site presents my skills, featured projects, background, and contact informat
 
 | Project | Description |
 | --- | --- |
-| Personal Portfolio | A responsive portfolio with theme switching, smooth navigation, project filters, and a contact workflow. |
 | [Weather API App](https://weather-api-lyart-delta.vercel.app) | Search for a city and view its current weather using the OpenWeatherMap API. |
 | [To-Do List](https://to-do-list-tnb5.vercel.app) | Add tasks and remove them as they are completed. |
 | [Calculator](https://simple-calculator-tnb5.vercel.app) | Perform basic arithmetic in the browser with clear and error handling. |
-| QR Code Generator | Generate scannable QR codes for text and contact details. |
-| Course Registration Form | Collect profile, course, skills, and qualification details in a structured registration experience. |
 
 ## Skills
 
