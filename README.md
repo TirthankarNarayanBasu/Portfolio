@@ -1,43 +1,83 @@
-# Tirthankar Narayan Basu — Portfolio
+# Tirthankar Narayan Basu — Developer Portfolio
 
-A responsive personal portfolio built with HTML, CSS, and vanilla JavaScript. It introduces my work and skills, showcases selected projects, and provides a contact form.
+A responsive personal portfolio website for Tirthankar Narayan Basu, a web developer and software designer based in Kolkata, India.
 
-## Features
+The site presents my skills, featured projects, background, and contact information in a polished single-page experience.
 
-- Responsive layout for desktop and mobile
-- Dark and light themes with the preference saved in the browser
-- Mobile navigation menu and project category filters
-- Scroll reveal effects, with reduced-motion support
-- Contact form powered by FormSubmit
+## Highlights
 
-## Skills
-
-The portfolio highlights eight skills: HTML, CSS, JavaScript, Python, PHP, DBMS, MySQL, and data structures and algorithms (DSA).
+- Responsive layout for desktop, tablet, and mobile screens
+- Persistent light and dark themes
+- Accessible mobile navigation
+- Project category filters for Web and Tools
+- Scroll reveal animations
+- FormSubmit-powered contact form
+- Direct email, phone, GitHub, LinkedIn, and Instagram links
 
 ## Featured projects
 
-- [To-Do List](https://github.com/TirthankarNarayanBasu/To-Do-List) — Add tasks and remove them when they’re done.
-- [Weather API App](https://github.com/TirthankarNarayanBasu/Weather-Api) — Search for a city and view its current weather using the OpenWeatherMap API.
-- [Calculator](https://github.com/TirthankarNarayanBasu/Calculator) — Perform basic arithmetic in the browser.
+| Project | Description |
+| --- | --- |
+| Personal Portfolio | A responsive portfolio with theme switching, smooth navigation, project filters, and a contact workflow. |
+| [Weather API App](https://weather-api-lyart-delta.vercel.app) | Search for a city and view its current weather using the OpenWeatherMap API. |
+| [To-Do List](https://to-do-list-tnb5.vercel.app) | Add tasks and remove them as they are completed. |
+| [Calculator](https://simple-calculator-tnb5.vercel.app) | Perform basic arithmetic in the browser with clear and error handling. |
+| QR Code Generator | Generate scannable QR codes for text and contact details. |
+| Course Registration Form | Collect profile, course, skills, and qualification details in a structured registration experience. |
 
-The portfolio also features a QR Code Generator and a Course Registration Form.
+## Skills
 
-## View locally
+- HTML and CSS
+- JavaScript
+- Python
+- PHP
+- DBMS
+- MySQL
+- Data Structures and Algorithms (DSA)
 
-Open `index.html` in a browser. No build step or package installation is required.
+## Built with
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Google Fonts
+- FormSubmit
+
+## Run locally
+
+No build tools or package installation are required.
+
+1. Clone the repository.
+2. Open `index.html` directly in a browser.
+
+Alternatively, use a local static server:
+
+```powershell
+python -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
+
+## Project structure
+
+```text
+.
+├── index.html          # Page structure and content
+├── style.css           # Layout, themes, and responsive styles
+├── script.js           # Navigation, theme, filters, and interactions
+├── assets/
+│   └── 1000341072.jpg  # Profile image
+├── LICENSE
+└── README.md
+```
 
 ## Contact
 
-- [GitHub](https://github.com/TirthankarNarayanBasu)
-- [LinkedIn](https://www.linkedin.com/in/tirthankar-narayan-basu-808633323)
-
-## Project files
-
-- `index.html` — Portfolio content and structure
-- `style.css` — Layout, themes, and responsive styles
-- `script.js` — Theme toggle, mobile navigation, project filters, and page interactions
-- `assets/` — Supporting image assets
+- Email: [kanikabose1980@gmail.com](mailto:kanikabose1980@gmail.com)
+- GitHub: [TirthankarNarayanBasu](https://github.com/TirthankarNarayanBasu)
+- LinkedIn: [Tirthankar Narayan Basu](https://www.linkedin.com/in/tirthankar-narayan-basu-808633323)
+- Instagram: [@_big___thinker_](https://www.instagram.com/_big___thinker_?stkn=M2k3MnY0dmltdWZm)
 
 ## License
 
-This project is available under the MIT License. See [LICENSE](LICENSE).
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
