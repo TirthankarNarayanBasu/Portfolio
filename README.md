@@ -71,6 +71,7 @@ Then visit `http://localhost:8000`.
 ## Contact
 
 - Email: [kanikabose1980@gmail.com](mailto:kanikabose1980@gmail.com)
+- College Email: [30942724053.bca@ticollege.org](mailto:30942724053.bca@ticollege.org)
 - GitHub: [TirthankarNarayanBasu](https://github.com/TirthankarNarayanBasu)
 - LinkedIn: [Tirthankar Narayan Basu](https://www.linkedin.com/in/tirthankar-narayan-basu-808633323)
 - Instagram: [@_big___thinker_](https://www.instagram.com/_big___thinker_?stkn=M2k3MnY0dmltdWZm)
