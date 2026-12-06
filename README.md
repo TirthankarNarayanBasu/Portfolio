@@ -21,6 +21,7 @@ The site presents my skills, featured projects, background, and contact informat
 | [Weather API App](https://weather-api-lyart-delta.vercel.app) | Search for a city and view its current weather using the OpenWeatherMap API. |
 | [To-Do List](https://to-do-list-tnb5.vercel.app) | Add tasks and remove them as they are completed. |
 | [Calculator](https://simple-calculator-tnb5.vercel.app) | Perform basic arithmetic in the browser with clear and error handling. |
+| [JobConnect](https://jobconnect.vercel.app) | Connect employers with job seekers through a streamlined job posting platform. |
 
 ## Skills
 
