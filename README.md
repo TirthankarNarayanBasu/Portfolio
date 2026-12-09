@@ -2,7 +2,7 @@
 
 A responsive personal portfolio website for Tirthankar Narayan Basu, a web developer and software designer based in Kolkata, India.
 
-The site presents my skills, featured projects, background, and contact information in a polished single-page experience.
+The site presents my education, skills, featured projects, background, and contact information in a polished single-page experience.
 
 ## Highlights
 
@@ -11,8 +11,16 @@ The site presents my skills, featured projects, background, and contact informat
 - Accessible mobile navigation
 - Project category filters for Web and Tools
 - Scroll reveal animations
+- Education timeline
 - FormSubmit-powered contact form
 - Direct email, phone, GitHub, LinkedIn, and Instagram links
+
+## Education
+
+- **Bachelor of Computer Applications** — Techno Main Salt Lake
+  - 8th semester, currently in progress
+- **Higher Secondary / 12th Boards**
+  - Completed in 2024
 
 ## Featured projects
 
@@ -21,6 +29,7 @@ The site presents my skills, featured projects, background, and contact informat
 | [Weather API App](https://weather-api-lyart-delta.vercel.app) | Search for a city and view its current weather using the OpenWeatherMap API. |
 | [To-Do List](https://to-do-list-tnb5.vercel.app) | Add tasks and remove them as they are completed. |
 | [Calculator](https://simple-calculator-tnb5.vercel.app) | Perform basic arithmetic in the browser with clear and error handling. |
+| [Resume Builder](https://resume-builder-tnb5.vercel.app/) | Create and customize professional resumes in the browser. |
 
 ## Skills
 
