@@ -125,6 +125,88 @@
         .skill-card p { color: var(--muted); font-size: .85rem; }
         .skill-icon { color: var(--accent); font-size: 1.3rem; font-weight: 700; }
 
+        .education-section {
+            background: #111b2d;
+            border-block: 1px solid var(--line);
+        }
+        [data-theme="light"] .education-section { background: #edf3fb; }
+        .education-wrap { max-width: 1120px; }
+        .education-heading { margin-bottom: 24px; }
+        .education-heading h2 { margin-top: 12px; }
+        .education-timeline { position: relative; margin-top: 38px; }
+        .education-timeline::before {
+            content: "";
+            position: absolute;
+            left: 7px;
+            top: 12px;
+            bottom: 57px;
+            width: 1px;
+            background: rgba(112, 167, 255, .25);
+        }
+        .education-item {
+            position: relative;
+            display: grid;
+            grid-template-columns: 18px 1fr;
+            gap: 28px;
+            min-height: 126px;
+        }
+        .education-item + .education-item { margin-top: 18px; }
+        .timeline-dot {
+            position: relative;
+            z-index: 1;
+            width: 15px;
+            height: 15px;
+            margin-top: 6px;
+            border-radius: 50%;
+            border: 2px solid #6e78c6;
+            background: #111b2d;
+            box-shadow: 0 0 0 4px rgba(112, 167, 255, .03);
+        }
+        [data-theme="light"] .timeline-dot { background: #edf3fb; }
+        .timeline-dot-current {
+            border: 0;
+            background: #7478e8;
+            box-shadow: 0 0 0 5px rgba(116, 120, 232, .12);
+        }
+        .education-content { padding-top: 0; }
+        .education-meta {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #748cf0;
+            font-size: .72rem;
+            line-height: 1;
+            font-weight: 700;
+            letter-spacing: .13em;
+            text-transform: uppercase;
+        }
+        .education-meta i {
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: #4b5b80;
+        }
+        .education-content h3 {
+            margin-top: 16px;
+            font-size: 1.05rem;
+            line-height: 1.25;
+        }
+        .education-institution {
+            margin-top: 8px;
+            color: #7791be;
+            font-size: .92rem;
+        }
+        .education-status {
+            display: inline-block;
+            margin-top: 8px;
+            border-radius: 5px;
+            padding: 5px 9px;
+            background: rgba(112, 167, 255, .1);
+            color: #87a6d6;
+            font-size: .68rem;
+            line-height: 1.2;
+        }
+
         .project-toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
         .filter-button { border: 1px solid var(--line); border-radius: 999px; padding: 8px 15px; background: transparent; color: var(--muted); font-weight: 600; }
         .filter-button.active, .filter-button:hover { background: var(--primary); border-color: var(--primary); color: #06221d; }
