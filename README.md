@@ -18,9 +18,9 @@ The site presents my education, skills, featured projects, background, and conta
 ## Education
 
 - **Bachelor of Computer Applications** — Techno Main Salt Lake
-  - 8th semester, currently in progress
-- **Higher Secondary / 12th Boards**
-  - Completed in 2024
+  - 5th semester, 3rd year, currently in progress
+- **Class 12 — Biological Sciences** — Belgharia Deshapriya Vidyaniketan Boys High School (2024)
+- **Class 10** — Ramkrishna Vivekananda Mission Barrackpore (2022)
 
 ## Featured projects
 
@@ -30,6 +30,8 @@ The site presents my education, skills, featured projects, background, and conta
 | [To-Do List](https://to-do-list-tnb5.vercel.app) | Add tasks and remove them as they are completed. |
 | [Calculator](https://simple-calculator-tnb5.vercel.app) | Perform basic arithmetic in the browser with clear and error handling. |
 | [Resume Builder](https://resume-builder-tnb5.vercel.app/) | Create and customize professional resumes in the browser. |
+| [Uncharted](https://github.com/TirthankarNarayanBasu/uncharted) | Group project. |
+| [AWS Hotel Elara](https://github.com/TirthankarNarayanBasu/AWS-hotel-elara) | Group project for Hotel Elara. |
 
 ## Skills
 
