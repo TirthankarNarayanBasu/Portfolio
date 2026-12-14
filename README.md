@@ -30,8 +30,8 @@ The site presents my education, skills, featured projects, background, and conta
 | [To-Do List](https://to-do-list-tnb5.vercel.app) | Add tasks and remove them as they are completed. |
 | [Calculator](https://simple-calculator-tnb5.vercel.app) | Perform basic arithmetic in the browser with clear and error handling. |
 | [Resume Builder](https://resume-builder-tnb5.vercel.app/) | Create and customize professional resumes in the browser. |
-| [Uncharted](https://github.com/TirthankarNarayanBasu/uncharted) | Group project. |
-| [AWS Hotel Elara](https://github.com/TirthankarNarayanBasu/AWS-hotel-elara) | Group project for Hotel Elara. |
+| [Uncharted](https://github.com/TirthankarNarayanBasu/uncharted) | Web application. |
+| [AWS Hotel Elara](https://github.com/TirthankarNarayanBasu/AWS-hotel-elara) | Web application for Hotel Elara. |
 
 ## Skills
 
